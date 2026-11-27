@@ -13,10 +13,10 @@ class Button {// we have to create the variables in here before we do anyhting, 
     bHeight = 100;
   }
 
-  void drawb() { //this draws the buttons on to the screen init also changes it colour depending on if it on square
+  void drawb() { //this draws the buttons on to the screen init 
     rectMode(CENTER);
 
-    if (isHovering == false) {
+    if (isHovering == false) { //also changes it colour depending on if it on square
       fill(0, 255, 0);
     } else {
       fill(0, 0, 255);
@@ -31,7 +31,8 @@ class Button {// we have to create the variables in here before we do anyhting, 
         mouseY > yPos - bHeight/2 &&
         mouseY < yPos + bHeight/2) {
       isHovering = true;
-    } else {
+    } 
+    else {
       isHovering = false;
     }
   }

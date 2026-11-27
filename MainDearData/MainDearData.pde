@@ -28,5 +28,17 @@ void draw()
   leftB.updateb();
   leftB.drawb();
 
-  
+}
+
+void mouseClicked(){
+  if (rightB.isHovering == true){
+    println("right is clicked");
+  }
+  else if (leftB.isHovering == true){
+    println("left is clicked");
+  }
+  else{
+    println("air is clicked");
+  }
+    
 }
