@@ -1,4 +1,4 @@
-Id,Start time,Completion time,Email,Name,Manga Name,Type of Manga,When did you read?,Time started reading,Time stop reading,Location,Reason,Anything else?,Duration hh:mm
+﻿Id,Start time,Completion time,Email,Name,Manga Name,Type of Manga,When did you read?,Time started reading,Time stop reading,Location,Reason,Anything else?,Duration hh:mm
 1,12/10/2026 16:04,12/10/2026 16:05,anonymous,,Tyrant TD,Isekai,08/10/2026,11:24 AM,11:32 AM,Bus,Travelling,,00:08
 2,12/10/2026 16:08,12/10/2026 16:21,anonymous,,Tyrant TD,Isekai,08/10/2026,11:45 AM,12:00 PM,Home,Eating,,00:15
 3,12/10/2026 16:23,12/10/2026 16:24,anonymous,,Tyrant TD,Isekai,09/10/2026,8:25 AM,8:55 AM,Home,Using the toilet,,00:30
@@ -22,4 +22,56 @@ Id,Start time,Completion time,Email,Name,Manga Name,Type of Manga,When did you r
 21,14/10/2026 20:49,14/10/2026 21:19,anonymous,,Tyrant TD,Isekai,14/10/2026,8:49 PM,9:19 PM,Home,Eating,,00:30
 22,15/10/2026 10:13,15/10/2026 10:28,anonymous,,Toramimi Onna ni Natta tote,Slice of life,15/10/2026,10:14 AM,10:27 AM,Home,Using the toilet,,00:13
 23,15/10/2026 16:47,15/10/2026 16:48,anonymous,,Onimai,Slice of life,15/10/2026,4:41 PM,4:48 PM,Bus,Travelling,,00:07
+24,16/10/2026 18:55,16/10/2026 18:56,anonymous,,Ghost story,Horror,16/10/2026,6:48 PM,6:54 PM,Home,Avoiding another task,,00:06
+25,16/10/2026 18:57,16/10/2026 19:06,anonymous,,Onimai Anthology ,Slice of life,16/10/2026,6:57 PM,7:05 PM,Home,Avoiding another task,,00:08
+26,16/10/2026 19:17,16/10/2026 19:23,anonymous,,Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake,Romance ,16/10/2026,7:17 PM,7:21 PM,Home,Avoiding another task,,00:04
+27,19/10/2026 16:59,19/10/2026 17:01,anonymous,,Mitame to Urahara,Slice of life,19/10/2026,4:16 PM,4:27 PM,Bus,Travelling,Fuhhh i had to go back to return laptop wasted 20min,00:11
+28,20/10/2026 08:36,20/10/2026 08:37,anonymous,,Mitame to Urahara,Slice of life,20/10/2026,8:31 AM,8:37 AM,Bus,Travelling,,00:06
+29,20/10/2026 08:40,20/10/2026 08:41,anonymous,,Momiji to Kouyou,Romance,20/10/2026,8:38 AM,8:40 AM,Bus,Travelling,,00:02
+30,20/10/2026 17:56,20/10/2026 18:03,anonymous,,The Case Of Reincarnating As A Mob Cultist In An Eroge Where Everyone Is Ready To Go All Out,Isekai,20/10/2026,5:58 PM,6:02 PM,Home,Using the toilet,,00:04
+31,20/10/2026 23:07,20/10/2026 23:08,anonymous,,"Yaraare-yaku no Akutoku Kojin-inchou ni Tensei Shita Ore, Main Heroine no Musume-tachi ni Suka rete Shimau",Isekai,20/10/2026,10:58 PM,11:08 PM,Home,Bored,,00:10
+32,21/10/2026 11:13,21/10/2026 11:14,anonymous,,"Reincarnated as a Villainous Duke to Be Condemned by My Daughter: Even Though I Stopped Acting like a Villain, My Daughter Is Becoming the ""Ice Princess""",Isekai,21/10/2026,11:11 AM,11:12 AM,Home,Avoiding another task,,00:01
+33,21/10/2026 15:32,21/10/2026 15:33,anonymous,,All-Class Awakening: God Slayer,System slop,21/10/2026,1:58 PM,3:32 PM,Home,Bored,System slop peak,01:34
+34,21/10/2026 18:13,21/10/2026 18:14,anonymous,,All-Class Awakening: God Slayer,System Slop,21/10/2026,5:59 PM,6:13 PM,Other,Bored,No moodle no stidy,00:14
+35,22/10/2026 15:33,22/10/2026 15:33,anonymous,,Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake,Romance,22/10/2026,3:30 PM,3:33 PM,Home,Using the toilet,,00:03
+36,22/10/2026 15:41,22/10/2026 15:42,anonymous,,Jitaku de Natural ni Josou-suru Danshi,Slice of life,23/10/2026,3:40 AM,3:42 AM,Home,Bored,,00:02
+37,23/10/2026 21:55,23/10/2026 21:56,anonymous,,All-Class Awakening: God Slayer,System slop,23/10/2026,4:00 PM,4:47 PM,Home,Avoiding another task,,00:47
+38,24/10/2026 11:18,24/10/2026 11:20,anonymous,,All-Class Awakening: God Slayer,System slop,23/10/2026,9:57 PM,11:33 PM,Home,Eating,the all class awoken mania pretty cool there a cool guy,01:36
+39,29/10/2026 08:46,29/10/2026 08:47,anonymous,,Mitame to Urahara,Slice of life,29/10/2026,8:41 AM,8:46 AM,Home,Relaxing / free time,,00:05
+40,30/10/2026 22:42,30/10/2026 22:43,anonymous,,Mitame to Urahara,Slice of life,30/10/2026,10:39 PM,10:42 PM,Home,Eating,,00:03
+41,30/10/2026 22:46,30/10/2026 22:47,anonymous,,Ore wa Bishoujo VTuber,Slice of life,30/10/2026,10:43 PM,10:47 PM,Home,Eating,,00:04
+42,30/10/2026 22:56,30/10/2026 22:57,anonymous,,"Why Did I, a Onee-san Enthusiast, Fall for Tiny You?",Romance,30/10/2026,10:49 PM,10:57 PM,Home,Eating,,00:08
+43,30/10/2026 23:11,30/10/2026 23:11,anonymous,,Meoto de Safari,Isekai,30/10/2026,11:00 PM,11:11 PM,Home,Eating,,00:11
+44,31/10/2026 02:47,31/10/2026 02:48,anonymous,,The Demon King's Daughter… Doesn't Want To Die.,Isekai,31/10/2026,2:23 AM,2:47 AM,Home,Before sleeping,,00:24
+45,01/11/2026 13:30,01/11/2026 13:32,anonymous,,"I'm the Older Brother of a Famous VTuber, But for Some Reason I Became Famous",Slice of life,01/11/2026,1:11 PM,1:32 PM,Home,Bored,,00:21
+46,01/11/2026 14:21,01/11/2026 14:21,anonymous,,"I'm the Older Brother of a Famous VTuber, But for Some Reason I Became Famous",Slice of life,01/11/2026,1:37 PM,2:21 PM,Home,Avoiding another task,,00:44
+47,01/11/2026 15:06,01/11/2026 15:06,anonymous,,"I'm the Older Brother of a Famous VTuber, But for Some Reason I Became Famous",Slice of life,01/11/2026,2:59 PM,3:06 PM,Home,Eating,,00:07
+48,01/11/2026 21:11,01/11/2026 21:11,anonymous,,Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake,Romance,01/11/2026,9:08 PM,9:12 PM,Home,Eating,,00:04
+49,01/11/2026 21:15,01/11/2026 21:16,anonymous,,"Musume ni Danzai Sareru Akuyaku Koushaku ni Tensei Shitemashita - Akuyaku Move wo Yameta noni Nazeka Musume ga ""Koori no Reijou"" Kasuru Ken",Isekai,01/11/2026,9:13 PM,9:15 PM,Home,Eating,,00:02
+50,03/11/2026 12:04,03/11/2026 12:05,anonymous,,Momiji to Kouyou,Romance,03/11/2026,11:57 AM,12:01 PM,Home,Avoiding another task,,00:04
+51,03/11/2026 12:05,03/11/2026 12:06,anonymous,,Ore ga Watashi ni Naru made,Slice of life,03/11/2026,12:02 PM,12:06 PM,Home,Avoiding another task,,00:04
+52,03/11/2026 12:16,03/11/2026 12:16,anonymous,,Juumonji-kun shika Mienai!!,Romance,03/11/2026,12:11 PM,12:16 PM,Home,Avoiding another task,,00:05
+53,03/11/2026 12:20,03/11/2026 12:20,anonymous,,All My Neighbors are Convinced the Female Knight from My Rice Field is My Wife,Slice of life,03/11/2026,12:17 PM,12:20 PM,Home,Avoiding another task,,00:03
+54,04/11/2026 16:21,04/11/2026 16:23,anonymous,,Hogamdoro Skill Boksa!,Isekai,04/11/2026,3:33 PM,4:07 PM,Bus,Travelling,some skibidi guy shouted wake me up inside at me while walking,00:34
+55,04/11/2026 22:31,04/11/2026 22:32,anonymous,,Hogamdoro Skill Boksa!,Isekai,04/11/2026,10:03 PM,10:31 PM,Other,Eating,,00:28
+56,04/11/2026 22:40,04/11/2026 22:40,anonymous,,Ore wa Bishoujo VTuber,Slice of life,04/11/2026,10:38 PM,10:40 PM,Other,Bored,,00:02
+57,04/11/2026 22:58,04/11/2026 22:59,anonymous,,Tonari no Heya no Dwarf-san,Romance,04/11/2026,10:51 PM,10:58 PM,Other,Bored,,00:07
+58,04/11/2026 23:14,04/11/2026 23:15,anonymous,,The World's Strongest Fire Mage,Isekai,04/11/2026,11:05 PM,11:14 PM,Other,Bored,,00:09
+59,05/11/2026 00:01,05/11/2026 00:02,anonymous,,"Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku o Kakushitai",Isekai,04/11/2026,11:30 PM,12:02 AM,Other,Bored,,00:32
+60,05/11/2026 22:25,05/11/2026 22:25,anonymous,,"Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku o Kakushitai",Isekai,05/11/2026,10:00 PM,10:25 PM,Home,Eating,,00:25
+61,05/11/2026 22:43,05/11/2026 22:43,anonymous,,Koisuru Futari wa Kiba wo Kakusu ~Gap ga Arisugiru Couple no Hanashi~,Romance,05/11/2026,10:40 PM,10:43 PM,Home,Eating,,00:03
+62,07/11/2026 12:39,07/11/2026 12:40,anonymous,,Hogamdoro Skill Boksa!,Isekai,07/11/2026,12:34 PM,12:39 PM,Home,Bored,,00:05
+63,07/11/2026 12:51,07/11/2026 12:51,anonymous,,Onimai,Slice of life,07/11/2026,12:48 PM,12:51 PM,Home,Bored,Fav managa onimai updated,00:03
+64,07/11/2026 13:04,07/11/2026 13:05,anonymous,,Healing at the Academy Convenience Store,Isekai,07/11/2026,12:58 PM,1:05 PM,Home,Bored,,00:07
+65,07/11/2026 21:14,07/11/2026 21:14,anonymous,,Venus puts fur on me,Horror,07/11/2026,8:48 PM,9:14 PM,Home,Avoiding another task,,00:26
+66,11/11/2026 15:57,11/11/2026 15:58,anonymous,,My Youth Begins on a Train Platform With a Top-Tier Gal From Another School,Romance,11/11/2026,3:43 PM,3:57 PM,Home,Using the toilet,,00:14
+67,14/11/2026 17:04,14/11/2026 17:05,anonymous,,Crossdressing Pandemic,Slice of life,14/11/2026,4:51 PM,5:05 PM,Home,Bored,,00:14
+68,14/11/2026 17:46,14/11/2026 17:47,anonymous,,Crossdressing Pandemic,Slice of life,14/11/2026,5:11 PM,5:46 PM,Home,Using the toilet,,00:35
+69,16/11/2026 18:22,16/11/2026 18:22,anonymous,,Josou Danshi wa Skirt o Nugitai!,Romance,16/11/2026,10:04 AM,11:32 AM,Home,Avoiding another task,,01:28
+70,16/11/2026 18:22,16/11/2026 18:23,anonymous,,Josou Danshi wa Skirt o Nugitai!,Romance,16/11/2026,5:59 PM,6:23 PM,Home,Eating,,00:24
+71,19/11/2026 16:44,19/11/2026 16:45,anonymous,,Ichigo-chan on Sundays,Romance,18/11/2026,10:05 PM,11:27 PM,Other,Bored,,01:22
+72,25/11/2026 08:25,25/11/2026 08:25,anonymous,,Jitaku de Natural ni Josou-suru Danshi,Slice of life,25/11/2026,8:23 AM,8:25 AM,Home,Relaxing / free time,,00:02
+73,25/11/2026 08:44,25/11/2026 08:45,anonymous,,"Tsuihou-kei no Akuyaku Party no Leader ni Tensei Shita node, Zamaa Sareru Mae ni Jibun o Tsuihou Shimashita.: Skill o Ubau ""Steal"" tte Akuyakusugiru kedo Tsuyosugiru",Isekai,25/11/2026,8:37 AM,8:44 AM,Home,Relaxing / free time,,00:07
+74,27/11/2026 00:57,27/11/2026 00:58,anonymous,,Wind Breaker,Sports,26/11/2026,10:22 PM,10:51 PM,Home,Using the toilet,,00:29
+75,27/11/2026 09:39,27/11/2026 09:40,anonymous,,Wind Breaker,Sports,27/11/2026,8:53 AM,9:38 AM,Home,Avoiding another task,,00:45
 ,,,,,,,,,,,,,
