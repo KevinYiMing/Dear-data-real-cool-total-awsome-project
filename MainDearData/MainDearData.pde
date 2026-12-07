@@ -5,12 +5,12 @@ void setup(){
   size(800,800);
   
   String[] rows = loadStrings("Dear data Manga Form.csv");// puts data into a 2d list
-  String[][] data = new String[rows.length][];
-  for (int i = 0; i<rows.length; i++){
-    data[i] =split(rows[i],",");
-    println(data[i]);
+  String[][] data = new String[rows.length-1][];
+  for (int i = 1; i<rows.length; i++){
+    data[i-1] = split(rows[i],",");
+    println(data[i-1][0]);
   }
-
+  
 }
 
 
