@@ -10,8 +10,8 @@ void setup(){
     data[i-1] = split(rows[i],",");
     println(data[i-1][0]);
   }
-  println("2nd last row: "+ rows[rows.length-2]);// THERRES JUST A RANDOM ROW OF COMMAS?!
-  println("last row: "+ rows[rows.length-1]);
+  println("2nd last row: "+ join(data[data.length-2],","));// THERRES JUST A RANDOM ROW OF COMMAS?!
+  println("last row: "+ join(data[data.length-1],","));
   //String[][] hhmm = new String[data.length][];
   //for( int i = 0; i<data.length-1; i++){
   //  hhmm[i] = split(data[i][13],":");
