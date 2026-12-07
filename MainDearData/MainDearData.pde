@@ -5,8 +5,8 @@ void setup(){
   size(800,800);
   
   String[] rows = loadStrings("Dear data Manga Form.csv");//Loads csv in 1d array
-  String[][] data = new String[rows.length-2][];//decreasing row size by 2 to get rid of first and last row
-  for (int i = 1; i<rows.length-1; i++){
+  String[][] data = new String[rows.length-1][];//decreasing row size by 1 to get rid of first
+  for (int i = 1; i<rows.length; i++){
     data[i-1] = split(rows[i],",");
   }
  
@@ -15,8 +15,9 @@ void setup(){
   //  hhmm[i] = split(data[i][13],":");
   //  println(hhmm[i][0]+hhmm[i][1]);
   //}
-  println(data[29][5]+","+data[29][13]);//ffs the manga titles has commass in them causing problems when splitting
-  println(data[30][5]+","+data[30][13]);
+  for(int i = 0; i<data.length; i++){//test for commas in manga titles
+    println(data[i][0]+"<>"+data[i][5]+"<<>>"+data[i][13]);
+  }
 }
   
   
