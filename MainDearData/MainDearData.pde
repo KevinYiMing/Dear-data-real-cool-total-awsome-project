@@ -15,14 +15,20 @@ void setup(){
     hhmm[i] = split(data[i][13],":");
   }
   
-  int hh;
-  int mm;
   for(int i =0; i<data.length; i++){//gonna multiply hh by 60 and addit to total minutes then replaces the data list with that
+    int hh = 0;
+    int mm = 0;
     hh = int(hhmm[i][0]);
     mm = int(hhmm[i][1]);
-    println(hh);
+    println(hh+"<>"+mm);
+    mm += (hh*60);
+    println(mm);
+    data[i][13] = String.valueOf(mm);
   }
   
+  //for(int i = 0; i<data.length; i++){//test for commas in manga titles
+  //  println(data[i][0]+"<>"+data[i][5]+"<<>>"+data[i][13]);
+  //}
 }
   
   
