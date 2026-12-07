@@ -1,39 +1,23 @@
-String[] genredatarows;
-String[] items;
-float duration;
 
 Button leftB = new Button(100,300);
 Button rightB = new Button((800-100),300);
-void setup()
-{
- size(800,800);
- 
- genredatarows = loadStrings("Dear data Manga Form.csv");
- println(genredatarows[0]);
- for(int i=0; i < genredatarows.length; i++){
-    items = split(genredatarows[i],",");
- println(items[2]);
- }
+void setup(){
+  size(800,800);
+  String[] rows = loadStrings("Dear data Manga Form.csv");
+  String[][] data = new String[rows.length][];
+  for (int i = 0; i<rows.length; i++){
+    data[i] =split(rows[i],",");
+    println(data[i]);
+  }
 
- 
 }
 
 
-void draw()
-{
-  
-  for(int i=0; i < genredatarows.length; i++){
-    items = split(genredatarows[i],",");
-    duration = float(items[1]);
-    rectMode(CORNER);
-    fill(255,0,0);
-    rect(20,i*20,duration,20);
-  }
+void draw(){
   rightB.updateb();
   rightB.drawb();
   leftB.updateb();
   leftB.drawb();
-
 }
 
 void mouseClicked(){
