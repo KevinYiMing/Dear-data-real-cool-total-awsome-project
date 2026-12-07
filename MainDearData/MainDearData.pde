@@ -3,7 +3,8 @@ Button leftB = new Button(100,300);
 Button rightB = new Button((800-100),300);
 void setup(){
   size(800,800);
-  String[] rows = loadStrings("Dear data Manga Form.csv");
+  
+  String[] rows = loadStrings("Dear data Manga Form.csv");// puts data into a 2d list
   String[][] data = new String[rows.length][];
   for (int i = 0; i<rows.length; i++){
     data[i] =split(rows[i],",");
