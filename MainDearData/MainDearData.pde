@@ -10,14 +10,19 @@ void setup(){
     data[i-1] = split(rows[i],",");
   }
  
-  //String[][] hhmm = new String[data.length][];
-  //for(int i = 0; i<rows.length-2; i++){
-  //  hhmm[i] = split(data[i][13],":");
-  //  println(hhmm[i][0]+hhmm[i][1]);
-  //}
-  for(int i = 0; i<data.length; i++){//test for commas in manga titles
-    println(data[i][0]+"<>"+data[i][5]+"<<>>"+data[i][13]);
+  String[][] hhmm = new String[data.length][]; //temp table to hold the hhmm
+  for(int i = 0; i<data.length; i++){
+    hhmm[i] = split(data[i][13],":");
   }
+  
+  int hh;
+  int mm;
+  for(int i =0; i<data.length; i++){//gonna multiply hh by 60 and addit to total minutes then replaces the data list with that
+    hh = int(hhmm[i][0]);
+    mm = int(hhmm[i][1]);
+    println(hh);
+  }
+  
 }
   
   
