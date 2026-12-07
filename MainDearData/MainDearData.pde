@@ -8,17 +8,16 @@ void setup(){
   String[][] data = new String[rows.length-2][];//decreasing row size by 2 to get rid of first and last row
   for (int i = 1; i<rows.length-1; i++){
     data[i-1] = split(rows[i],",");
-    println(data[i-1][0]);
   }
-  println("2nd last row: "+ join(data[data.length-2],","));// THERRES JUST A RANDOM ROW OF COMMAS?!
-  println("last row: "+ join(data[data.length-1],","));
+ 
   //String[][] hhmm = new String[data.length][];
-  //for( int i = 0; i<data.length-1; i++){
+  //for(int i = 0; i<rows.length-2; i++){
   //  hhmm[i] = split(data[i][13],":");
   //  println(hhmm[i][0]+hhmm[i][1]);
   //}
-  
-  }
+  println(data[29][5]+","+data[29][13]);//ffs the manga titles has commass in them causing problems when splitting
+  println(data[30][5]+","+data[30][13]);
+}
   
   
 
