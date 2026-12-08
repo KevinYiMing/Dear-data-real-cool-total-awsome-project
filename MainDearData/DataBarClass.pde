@@ -55,6 +55,7 @@ class DataBar{
   
   void DrawBar(){ //draws the rectangles for bars
     rectMode(CORNER);
+    stroke(255, 175, 204);
     if (IsHovering){
       fill(255, 175, 204);}
     else{
@@ -80,7 +81,8 @@ class DataBar{
 //displays like the genre and time in a little box that follows cursor
   void HoverWindow(){
     rectMode(CORNER);
-    fill(255,255,255);
+    stroke(255, 207, 210);
+    fill(251, 248, 204);
     textSize(28);
     textAlign(LEFT);
     if(IsHovering){
