@@ -8,6 +8,8 @@ int SortPointer =0;
 
 int TotalSessions = 0;
 
+String[] iconPngs = {"Isekai.png","romance.png","horror.png","slice.png","system.png","sports.png"};
+
 Button leftB;
 Button rightB;
 
