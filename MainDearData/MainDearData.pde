@@ -51,10 +51,9 @@ void setup(){
   
 void draw(){
   background(205, 180, 219);
-  if(SortModes[SortPointer] == "Year"){
-    textSize(28);
-    fill(189, 224, 254);
-    text(SortModes[SortPointer],width/2, 300);}
+  textSize(28);
+  fill(189, 224, 254);
+  text(("Sort by: "+SortModes[SortPointer]),width/2-100, 300);
   
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
@@ -76,9 +75,13 @@ void draw(){
 
 void mouseClicked(){
   if (rightB.isHovering == true){
-    println("right is clicked");
+    SortPointer++;
+    if(SortPointer >= SortModes.length){
+      SortPointer = 0;}
   }
   else if (leftB.isHovering == true){
-    println("left is clicked");
+    SortPointer-= 1;
+    if(SortPointer < 0){
+      SortPointer = SortModes.length-1;}
   }
 }
