@@ -2,6 +2,9 @@ String[][] data; //data 2d array now global
 DataBar[] bars; //looks like i can put it in an array pretty cool
 String[] genres = {"Isekai","Romance", "Horror", "Slice of life", "System slop", "Sports"};
 
+String[] SortModes = {"Year","October","November","December"};
+int SortPointer =0;
+
 Button leftB;
 Button rightB;
 
@@ -48,6 +51,11 @@ void setup(){
   
 void draw(){
   background(205, 180, 219);
+  if(SortModes[SortPointer] == "Year"){
+    textSize(28);
+    fill(189, 224, 254);
+    text(SortModes[SortPointer],width/2, 300);}
+  
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
     bars[i].DrawBar();

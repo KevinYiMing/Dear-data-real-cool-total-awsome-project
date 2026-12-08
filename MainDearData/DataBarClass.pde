@@ -26,9 +26,9 @@ class DataBar{
   void DrawBar(){ //draws the rectangles for bars
     rectMode(CORNER);
     if (IsHovering){
-      fill(162, 210, 255);}
+      fill(255, 175, 204);}
     else{
-      fill(189, 224, 254);}
+      fill(255, 200, 221);}
     rect(xPos,yPos,SumTime,bHeight);
   }
   
