@@ -33,8 +33,5 @@ class DataBar{
         mouseY < yPos + bHeight) {
       println(Genre);
     } 
-    else{
-      println("no genre");
-    }
     }
 }

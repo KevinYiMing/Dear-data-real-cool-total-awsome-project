@@ -2,10 +2,14 @@ String[][] data; //data 2d array now global
 DataBar[] bars; //looks like i can put it in an array pretty cool
 String[] genres = {"Isekai","Romance", "Horror", "Slice of life", "System slop", "Sports"};
 
-Button leftB = new Button(100,300);
-Button rightB = new Button((800-100),300);
+Button leftB;
+Button rightB;
+
 void setup(){
   size(800,800);
+  
+  leftB = new Button(100,300);
+  rightB = new Button((800-100),300);
   
   String[] rows = loadStrings("Dear data Manga Form.csv");//Loads csv in 1d array
   data = new String[rows.length-1][];//decreasing row size by 1 to get rid of first
@@ -46,6 +50,7 @@ void draw(){
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
   }
+  
   rightB.updateb();
   rightB.drawb();
   leftB.updateb();
