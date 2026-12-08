@@ -36,12 +36,14 @@ void setup(){
   }
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     println(bars[i].Genre+": "+bars[i].SumTime);
+    bars[i].DrawBar();
   }
  
 }
   
   
 void draw(){
+  
   rightB.updateb();
   rightB.drawb();
   leftB.updateb();

@@ -19,6 +19,10 @@ class DataBar{
           SumTime += int(data[i][13]);
           println(SumTime);
         }
+      }
   }
-}
+  
+  void DrawBar(){ //draws the rectangles for bars
+    rect(xPos,yPos,SumTime,bHeight);
+  }
 }
