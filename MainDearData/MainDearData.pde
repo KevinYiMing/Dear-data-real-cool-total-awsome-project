@@ -1,6 +1,7 @@
 String[][] data; //data 2d array now global
+DataBar[] bars; //looks like i can put it in an array pretty cool
+String[] genres = {"Isekai","Romance", "Horror", "Slice of life", "System slop", "Sports"};
 
-DataBar Romance = new DataBar("Romance", 10,10);
 Button leftB = new Button(100,300);
 Button rightB = new Button((800-100),300);
 void setup(){
@@ -25,7 +26,17 @@ void setup(){
     mm += (hh*60);
     data[i][13] = String.valueOf(mm);
   }
-  Romance.FindTimeDuration();
+  
+  //creates the bar objects by adding them to array 
+  bars = new DataBar[genres.length];
+  for(int i =0; i<genres.length; i++){
+    bars[i] = new DataBar(genres[i], 10, 30*i);
+    bars[i].FindTimeDuration(); //finds the total sum of time for all genres
+    println(bars[i].SumTime);
+  }
+  for(int i =0; i<genres.length; i++){//test to see if all of them are correct
+    println(bars[i].Genre+": "+bars[i].SumTime);
+  }
  
 }
   

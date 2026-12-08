@@ -19,9 +19,6 @@ class DataBar{
           SumTime += int(data[i][13]);
           println(SumTime);
         }
-        else{
-          println("no add");
-        }
   }
 }
 }
