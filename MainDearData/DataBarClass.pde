@@ -45,8 +45,10 @@ class DataBar{
   void HoverWindow(){
     rectMode(CORNER);
     fill(255,255,255);
+    textSize(28);
     if(IsHovering){
-      textSize(128);
-      rect(mouseX, mouseY, 220, 220);
-      text(Genre,mouseX+10, mouseY+10);}}
+      rect(mouseX, mouseY, 250, 100);
+      fill(162, 210, 255);
+      text(Genre,mouseX+10, mouseY+30);
+      text(("Time: "+SumTime+" minutes"),mouseX+10, mouseY+60);}}
 }

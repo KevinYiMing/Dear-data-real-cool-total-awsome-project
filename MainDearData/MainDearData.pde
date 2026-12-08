@@ -52,15 +52,16 @@ void draw(){
     bars[i].CheckHover();
     bars[i].DrawBar();
   }
-  for(int i =0; i<genres.length; i++){//test to see if all of them are correct
-    bars[i].HoverWindow();
-  }
+ 
   
   rightB.updateb();
   rightB.drawb();
   leftB.updateb();
   leftB.drawb();
   
+  for(int i =0; i<genres.length; i++){//test to see if all of them are correct
+   bars[i].HoverWindow();
+  }
 }
 
 
