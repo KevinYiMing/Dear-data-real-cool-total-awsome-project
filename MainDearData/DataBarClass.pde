@@ -42,4 +42,11 @@ class DataBar{
     else{
       IsHovering = false;}
     }
+  void HoverWindow(){
+    rectMode(CORNER);
+    fill(255,255,255);
+    if(IsHovering){
+      textSize(128);
+      rect(mouseX, mouseY, 220, 220);
+      text(Genre,mouseX+10, mouseY+10);}}
 }
