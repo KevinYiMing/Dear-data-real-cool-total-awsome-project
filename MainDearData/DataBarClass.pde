@@ -5,6 +5,7 @@ class DataBar{
   float bHeight = 30;
   float bWidth = 0;
   int SumTime = 0;
+  boolean IsHovering = false;
     
   DataBar(String InGenre, float InxPos, float InyPos){
     Genre = InGenre;
@@ -23,6 +24,11 @@ class DataBar{
   }
   
   void DrawBar(){ //draws the rectangles for bars
+    rectMode(CORNER);
+    if (IsHovering){
+      fill(162, 210, 255);}
+    else{
+      fill(189, 224, 254);}
     rect(xPos,yPos,SumTime,bHeight);
   }
   
@@ -31,7 +37,9 @@ class DataBar{
         mouseX < xPos+SumTime &&
         mouseY > yPos &&
         mouseY < yPos + bHeight) {
-      println(Genre);
-    } 
+      IsHovering = true;
+    }
+    else{
+      IsHovering = false;}
     }
 }

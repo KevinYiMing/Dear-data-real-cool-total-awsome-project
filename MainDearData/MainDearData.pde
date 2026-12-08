@@ -49,6 +49,7 @@ void setup(){
 void draw(){
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
+    bars[i].DrawBar();
   }
   
   rightB.updateb();
@@ -67,8 +68,4 @@ void mouseClicked(){
   else if (leftB.isHovering == true){
     println("left is clicked");
   }
-  else{
-    println("air is clicked");
-  }
-    
 }
