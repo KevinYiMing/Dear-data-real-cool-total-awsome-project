@@ -15,7 +15,7 @@ class DataBar{
   void FindTimeDuration(){
       for(int i = 0; i<data.length; i++){
         println(data[i][6]);
-        if (data[i][6].equals(Genre)){
+        if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
           SumTime += int(data[i][13]);
           println(SumTime);
         }
