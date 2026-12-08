@@ -42,10 +42,6 @@ void setup(){
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
     println(bars[i].SumTime);
   }
-  for(int i =0; i<genres.length; i++){
-    println(bars[i].Genre+": "+bars[i].SumTime);//test to see if all of them are correct
-    bars[i].DrawBar();
-  }
  
 }
   

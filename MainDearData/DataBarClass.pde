@@ -6,6 +6,7 @@ class DataBar{
   float bWidth = 0;
   int SumTime = 0;
   boolean IsHovering = false;
+  
     
   DataBar(String InGenre, float InxPos, float InyPos){
     Genre = InGenre;
@@ -17,13 +18,32 @@ class DataBar{
       SumTime = 0;
       if(SortModes[SortPointer]== "Year"){
         for(int i = 0; i<data.length; i++){
-          println(data[i][6]);
           if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-            SumTime += int(data[i][13]);
-            println(SumTime);
-        }
-        }
-      }
+            SumTime += int(data[i][13]);}}}
+            
+      if(SortModes[SortPointer]== "October"){
+        for(int i = 0; i<data.length; i++){
+          String[] ddmmyyyy = new String[3];
+          ddmmyyyy = split(data[i][7],"/");
+          if(ddmmyyyy[1].equals("10")){
+            if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
+              SumTime += int(data[i][13]);}}}}
+              
+      if(SortModes[SortPointer]== "November"){
+        for(int i = 0; i<data.length; i++){
+          String[] ddmmyyyy = new String[3];
+          ddmmyyyy = split(data[i][7],"/");
+          if(ddmmyyyy[1].equals("11")){
+            if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
+              SumTime += int(data[i][13]);}}}}
+              
+      else if(SortModes[SortPointer]== "December"){
+        for(int i = 0; i<data.length; i++){
+          String[] ddmmyyyy = new String[3];
+          ddmmyyyy = split(data[i][7],"/");
+          if(ddmmyyyy[1].equals("12")){
+            if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
+              SumTime += int(data[i][13]);}}}}
   }
   
   void DrawBar(){ //draws the rectangles for bars
