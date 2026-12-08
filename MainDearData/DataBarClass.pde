@@ -7,6 +7,7 @@ class DataBar{
   int SumTime = 0;
   boolean IsHovering = false;
   int Sessions;
+  PImage icon;
   
     
   DataBar(String InGenre, float InxPos, float InyPos){
@@ -59,6 +60,10 @@ class DataBar{
     else{
       fill(255, 200, 221);}
     rect(xPos,yPos,SumTime,bHeight);
+  }
+  
+  void DrawIcon(){
+    image(icon, xPos-50, yPos);
   }
   
   void CheckHover(){

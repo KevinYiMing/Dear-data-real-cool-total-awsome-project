@@ -45,7 +45,10 @@ void setup(){
     bars[i] = new DataBar(genres[i], 100, 60+(45*i));
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
     TotalSessions += bars[i].Sessions;
+    bars[i].icon = loadImage(iconPngs[i]);
+    bars[i].DrawIcon();
   }
+  
  
 }
   
@@ -62,6 +65,7 @@ void draw(){
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
     bars[i].DrawBar();
+    bars[i].DrawIcon();
   }
   
   
