@@ -55,6 +55,10 @@ void setup(){
   
 void draw(){
   background(205, 180, 219);
+  fill(251, 248, 204);
+  textSize(32);
+  textAlign(LEFT);
+  text(("MANGA STATISTICS"),60, 50);
   textSize(28);
   textAlign(CENTER);
   fill(189, 224, 254);
