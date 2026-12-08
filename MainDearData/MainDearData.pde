@@ -40,7 +40,7 @@ void setup(){
   //creates the bar objects by adding them to array 
   bars = new DataBar[genres.length];
   for(int i =0; i<genres.length; i++){
-    bars[i] = new DataBar(genres[i], 30, 10+(40*i));
+    bars[i] = new DataBar(genres[i], 100, 60+(45*i));
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
     TotalSessions += bars[i].Sessions;
   }

@@ -2,7 +2,7 @@ class DataBar{
   String Genre; //havee to create the attributes outside the constructor so that methods can read the attributes
   float xPos;
   float yPos;
-  float bHeight = 30;
+  float bHeight = 40;
   float bWidth = 0;
   int SumTime = 0;
   boolean IsHovering = false;
