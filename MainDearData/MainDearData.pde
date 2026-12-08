@@ -14,8 +14,8 @@ Button rightB;
 void setup(){
   size(800,500);
   background(205, 180, 219);
-  leftB = new Button(100,300);
-  rightB = new Button((800-100),300);
+  leftB = new Button(100,400);
+  rightB = new Button((800-100),400);
   
   String[] rows = loadStrings("Dear data Manga Form.csv");//Loads csv in 1d array
   data = new String[rows.length-1][];//decreasing row size by 1 to get rid of first
@@ -53,8 +53,8 @@ void draw(){
   textSize(28);
   textAlign(CENTER);
   fill(189, 224, 254);
-  text(("Sort by: "+SortModes[SortPointer]),width/2, 300);
-  text(("Total Sessions read: "+TotalSessions),width/2, 330);
+  text(("Sort by: "+SortModes[SortPointer]),width/2, 400);
+  text(("Total Sessions read: "+TotalSessions),width/2, 430);
 
   
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
