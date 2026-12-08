@@ -1,19 +1,23 @@
 class DataBar{
   String Genre;
-  int time;
-  
   float xPos;
   float yPos;
-  float bWidth;
-  float bHeight;
-  
-  DataBar(String InGenre){
-    String Genre = InGenre;
+  float bHeight = 10;
+  float bWidth = 0;
+    
+  DataBar(String InGenre, float InxPos, float InyPos){
+    Genre = InGenre;
+    xPos = InxPos;
+    yPos = InyPos;
   }
   
   void FindTimeDuration(){
       for(int i = 0; i<data.length; i++){
+        if (data[i][6]==Genre){
+          println("yes");
       }
+        else{
+          println("no2");}
   }
   
 }

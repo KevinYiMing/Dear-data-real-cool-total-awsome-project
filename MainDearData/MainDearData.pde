@@ -1,12 +1,13 @@
 String[][] data; //data 2d array now global
 
+DataBar Romance = new DataBar("Romance", 10,10);
 Button leftB = new Button(100,300);
 Button rightB = new Button((800-100),300);
 void setup(){
   size(800,800);
   
   String[] rows = loadStrings("Dear data Manga Form.csv");//Loads csv in 1d array
-  String[][] data = new String[rows.length-1][];//decreasing row size by 1 to get rid of first
+  data = new String[rows.length-1][];//decreasing row size by 1 to get rid of first
   for (int i = 1; i<rows.length; i++){
     data[i-1] = split(rows[i],",");
   }
@@ -25,12 +26,7 @@ void setup(){
     data[i][13] = String.valueOf(mm);
   }
   
-  
-  
-  
-  //for(int i = 0; i<data.length; i++){//test for commas in manga titles
-  //  println(data[i][0]+"<>"+data[i][5]+"<<>>"+data[i][13]);
-  //}
+ 
 }
   
   
@@ -39,6 +35,7 @@ void draw(){
   rightB.drawb();
   leftB.updateb();
   leftB.drawb();
+  
 }
 
 
