@@ -6,6 +6,7 @@ class DataBar{
   float bWidth = 0;
   int SumTime = 0;
   boolean IsHovering = false;
+  int Sessions;
   
     
   DataBar(String InGenre, float InxPos, float InyPos){
@@ -16,26 +17,30 @@ class DataBar{
   
   void FindTimeDuration(){
       SumTime = 0;
+      Sessions = 0;
       if(SortModes[SortPointer]== "Year"){
         for(int i = 0; i<data.length; i++){
           if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-            SumTime += int(data[i][13]);}}}
+            SumTime += int(data[i][13]);
+            Sessions++;}}}
             
-      if(SortModes[SortPointer]== "October"){
+      else if(SortModes[SortPointer]== "October"){
         for(int i = 0; i<data.length; i++){
           String[] ddmmyyyy = new String[3];
           ddmmyyyy = split(data[i][7],"/");
           if(ddmmyyyy[1].equals("10")){
             if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-              SumTime += int(data[i][13]);}}}}
+              SumTime += int(data[i][13]);
+              Sessions++;}}}}
               
-      if(SortModes[SortPointer]== "November"){
+      else if(SortModes[SortPointer]== "November"){
         for(int i = 0; i<data.length; i++){
           String[] ddmmyyyy = new String[3];
           ddmmyyyy = split(data[i][7],"/");
           if(ddmmyyyy[1].equals("11")){
             if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-              SumTime += int(data[i][13]);}}}}
+              SumTime += int(data[i][13]);
+              Sessions++;}}}}
               
       else if(SortModes[SortPointer]== "December"){
         for(int i = 0; i<data.length; i++){
@@ -43,7 +48,8 @@ class DataBar{
           ddmmyyyy = split(data[i][7],"/");
           if(ddmmyyyy[1].equals("12")){
             if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-              SumTime += int(data[i][13]);}}}}
+              SumTime += int(data[i][13]);
+              Sessions++;}}}}
   }
   
   void DrawBar(){ //draws the rectangles for bars
@@ -75,5 +81,6 @@ class DataBar{
       rect(mouseX, mouseY, 250, 100);
       fill(162, 210, 255);
       text(Genre,mouseX+10, mouseY+30);
-      text(("Time: "+SumTime+" minutes"),mouseX+10, mouseY+60);}}
+      text(("Time: "+SumTime+" minutes"),mouseX+10, mouseY+60);
+      text(("Sessions: "+Sessions),mouseX+10, mouseY+90);}}
 }

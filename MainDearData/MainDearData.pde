@@ -6,6 +6,8 @@ String[] genres = {"Isekai","Romance", "Horror", "Slice of life", "System slop",
 String[] SortModes = {"Year","October","November","December"};
 int SortPointer =0;
 
+int TotalSessions = 0;
+
 Button leftB;
 Button rightB;
 
@@ -40,6 +42,7 @@ void setup(){
   for(int i =0; i<genres.length; i++){
     bars[i] = new DataBar(genres[i], 30, 10+(40*i));
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
+    TotalSessions += bars[i].Sessions;
   }
  
 }
@@ -50,12 +53,14 @@ void draw(){
   textSize(28);
   fill(189, 224, 254);
   text(("Sort by: "+SortModes[SortPointer]),width/2-100, 300);
+  text(("Total Sessions read: "+TotalSessions),width/2-100, 450);
+
   
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
     bars[i].CheckHover();
     bars[i].DrawBar();
   }
- 
+  
   
   rightB.updateb();
   rightB.drawb();
@@ -73,15 +78,15 @@ void mouseClicked(){
   if (rightB.isHovering == true){
     SortPointer++;
     if(SortPointer >= SortModes.length){
-      SortPointer = 0;}
-    for(int i =0; i<genres.length; i++){
-      bars[i].FindTimeDuration();}
-  }
+      SortPointer = 0;}}
+      
   else if (leftB.isHovering == true){
     SortPointer-= 1;
     if(SortPointer < 0){
-      SortPointer = SortModes.length-1;}
-    for(int i =0; i<genres.length; i++){
-      bars[i].FindTimeDuration();}
-  }
+      SortPointer = SortModes.length-1;}}
+      
+  TotalSessions = 0;
+  for(int i =0; i<genres.length; i++){
+      bars[i].FindTimeDuration();
+      TotalSessions += bars[i].Sessions;}
 }
