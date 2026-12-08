@@ -7,7 +7,7 @@ Button rightB;
 
 void setup(){
   size(800,800);
-  
+  background(205, 180, 219);
   leftB = new Button(100,300);
   rightB = new Button((800-100),300);
   
@@ -34,7 +34,7 @@ void setup(){
   //creates the bar objects by adding them to array 
   bars = new DataBar[genres.length];
   for(int i =0; i<genres.length; i++){
-    bars[i] = new DataBar(genres[i], 10, 30*i);
+    bars[i] = new DataBar(genres[i], 30, 10+(40*i));
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
     println(bars[i].SumTime);
   }

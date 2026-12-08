@@ -17,9 +17,9 @@ class Button {// we have to create the variables in here before we do anyhting, 
     rectMode(CENTER);
 
     if (isHovering == false) { //also changes it colour depending on if it on square
-      fill(0, 255, 0);
+      fill(189, 224, 254);
     } else {
-      fill(0, 0, 255);
+      fill(162, 210, 255);
     }
 
     rect(xPos, yPos, bWidth, bHeight);
