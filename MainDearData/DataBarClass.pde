@@ -25,4 +25,16 @@ class DataBar{
   void DrawBar(){ //draws the rectangles for bars
     rect(xPos,yPos,SumTime,bHeight);
   }
+  
+  void CheckHover(){
+    if (mouseX > xPos &&
+        mouseX < xPos+SumTime &&
+        mouseY > yPos &&
+        mouseY < yPos + bHeight) {
+      println(Genre);
+    } 
+    else{
+      println("no genre");
+    }
+    }
 }

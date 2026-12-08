@@ -43,7 +43,9 @@ void setup(){
   
   
 void draw(){
-  
+  for(int i =0; i<genres.length; i++){//test to see if all of them are correct
+    bars[i].CheckHover();
+  }
   rightB.updateb();
   rightB.drawb();
   leftB.updateb();
