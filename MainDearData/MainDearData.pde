@@ -10,7 +10,7 @@ Button leftB;
 Button rightB;
 
 void setup(){
-  size(800,800);
+  size(800,500);
   background(205, 180, 219);
   leftB = new Button(100,300);
   rightB = new Button((800-100),300);
