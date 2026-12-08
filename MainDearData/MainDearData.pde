@@ -59,9 +59,14 @@ void draw(){
   textSize(32);
   textAlign(LEFT);
   text(("MANGA STATISTICS"),60, 50);
+  
+  fill(251, 248, 204);
+  rectMode(CENTER);
+  rect(width/2,405, 300,100);
+  
   textSize(28);
   textAlign(CENTER);
-  fill(189, 224, 254);
+  fill(162, 210, 255);
   text(("Sort by: "+SortModes[SortPointer]),width/2, 400);
   text(("Total Sessions read: "+TotalSessions),width/2, 430);
 
