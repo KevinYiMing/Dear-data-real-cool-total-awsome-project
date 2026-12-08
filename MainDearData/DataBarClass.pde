@@ -14,11 +14,14 @@ class DataBar{
   }
   
   void FindTimeDuration(){
-      for(int i = 0; i<data.length; i++){
-        println(data[i][6]);
-        if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
-          SumTime += int(data[i][13]);
-          println(SumTime);
+      SumTime = 0;
+      if(SortModes[SortPointer]== "Year"){
+        for(int i = 0; i<data.length; i++){
+          println(data[i][6]);
+          if (data[i][6].trim().equalsIgnoreCase(Genre)){ //Compare the string without empy space and capital laettters
+            SumTime += int(data[i][13]);
+            println(SumTime);
+        }
         }
       }
   }
@@ -42,6 +45,8 @@ class DataBar{
     else{
       IsHovering = false;}
     }
+    
+//displays like the genre and time in a little box that follows cursor
   void HoverWindow(){
     rectMode(CORNER);
     fill(255,255,255);

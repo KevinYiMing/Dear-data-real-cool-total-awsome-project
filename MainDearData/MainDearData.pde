@@ -2,6 +2,7 @@ String[][] data; //data 2d array now global
 DataBar[] bars; //looks like i can put it in an array pretty cool
 String[] genres = {"Isekai","Romance", "Horror", "Slice of life", "System slop", "Sports"};
 
+//creating the sotr modes
 String[] SortModes = {"Year","October","November","December"};
 int SortPointer =0;
 
@@ -41,8 +42,8 @@ void setup(){
     bars[i].FindTimeDuration(); //finds the total sum of time for all genres
     println(bars[i].SumTime);
   }
-  for(int i =0; i<genres.length; i++){//test to see if all of them are correct
-    println(bars[i].Genre+": "+bars[i].SumTime);
+  for(int i =0; i<genres.length; i++){
+    println(bars[i].Genre+": "+bars[i].SumTime);//test to see if all of them are correct
     bars[i].DrawBar();
   }
  
@@ -78,10 +79,14 @@ void mouseClicked(){
     SortPointer++;
     if(SortPointer >= SortModes.length){
       SortPointer = 0;}
+    for(int i =0; i<genres.length; i++){
+      bars[i].FindTimeDuration();}
   }
   else if (leftB.isHovering == true){
     SortPointer-= 1;
     if(SortPointer < 0){
       SortPointer = SortModes.length-1;}
+    for(int i =0; i<genres.length; i++){
+      bars[i].FindTimeDuration();}
   }
 }
