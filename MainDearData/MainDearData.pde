@@ -25,7 +25,7 @@ void setup(){
     mm += (hh*60);
     data[i][13] = String.valueOf(mm);
   }
-  
+  Romance.FindTimeDuration();
  
 }
   
