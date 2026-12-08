@@ -77,6 +77,7 @@ class DataBar{
     rectMode(CORNER);
     fill(255,255,255);
     textSize(28);
+    textAlign(LEFT);
     if(IsHovering){
       rect(mouseX, mouseY, 250, 100);
       fill(162, 210, 255);

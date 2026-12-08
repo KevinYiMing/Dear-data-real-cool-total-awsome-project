@@ -51,9 +51,10 @@ void setup(){
 void draw(){
   background(205, 180, 219);
   textSize(28);
+  textAlign(CENTER);
   fill(189, 224, 254);
-  text(("Sort by: "+SortModes[SortPointer]),width/2-100, 300);
-  text(("Total Sessions read: "+TotalSessions),width/2-100, 450);
+  text(("Sort by: "+SortModes[SortPointer]),width/2, 300);
+  text(("Total Sessions read: "+TotalSessions),width/2, 330);
 
   
   for(int i =0; i<genres.length; i++){//test to see if all of them are correct
